@@ -192,20 +192,20 @@
 <body>
 <header id="title-block-header">
 <h1 class="title">Dynamic Island</h1>
-<p class="subtitle">Phone Preview 15 · My Apps and Contacts · Windows
-x64</p>
+<p class="subtitle">Phone Preview 6 · App completion and ZIP updates ·
+Windows x64</p>
 </header>
 <nav id="TOC" role="doc-toc">
 <ul>
-<li><a href="#update-dynamic-island"
-id="toc-update-dynamic-island">Update Dynamic Island</a>
+<li><a href="#try-it-without-replacing-your-island"
+id="toc-try-it-without-replacing-your-island">Try it without replacing
+your Island</a>
 <ul>
-<li><a href="#on-phone-preview-5-or-earlier-only"
-id="toc-on-phone-preview-5-or-earlier-only">On Phone Preview 5 or
-earlier only</a></li>
-<li><a href="#on-phone-preview-6-or-newer-update-from-the-tray"
-id="toc-on-phone-preview-6-or-newer-update-from-the-tray">On Phone
-Preview 6 or newer: update from the tray</a></li>
+<li><a href="#add-the-updater-once" id="toc-add-the-updater-once">Add
+the updater once</a></li>
+<li><a href="#apply-future-updates-from-the-tray"
+id="toc-apply-future-updates-from-the-tray">Apply future updates from
+the tray</a></li>
 </ul></li>
 <li><a href="#android-phone-tab" id="toc-android-phone-tab">Android
 Phone tab</a>
@@ -226,11 +226,6 @@ id="toc-move-around-the-island">Move around the Island</a>
 <li><a href="#jarvis-commands-and-ai-answers"
 id="toc-jarvis-commands-and-ai-answers">JARVIS commands and AI
 answers</a></li>
-<li><a href="#train-jarvis-on-your-own-phrases"
-id="toc-train-jarvis-on-your-own-phrases">Train JARVIS on your own
-phrases</a></li>
-<li><a href="#teach-a-correction" id="toc-teach-a-correction">Teach a
-correction</a></li>
 <li><a href="#call-saved-contacts-from-jarvis"
 id="toc-call-saved-contacts-from-jarvis">Call saved contacts from
 JARVIS</a></li>
@@ -248,46 +243,13 @@ id="toc-the-separate-phone-remote">The separate Phone Remote</a></li>
 credits</a></li>
 </ul>
 </nav>
-<h2 id="update-dynamic-island">Update Dynamic Island</h2>
-<ul>
-<li>Type <strong><code>my apps</code></strong> in JARVIS and press
-<strong>Enter</strong>. Search and choose a single app from
-<strong>Pinned</strong>, <strong>Installed</strong>, or
-<strong>Running</strong>; click it to open, not pin. You can also type
-<strong><code>open my app &lt;name&gt;</code></strong> for an exact
-supported app. Windows tools that need privileged settings or
-nonstandard launch methods may still need Start.</li>
-<li>Import a local Android contacts export using <strong>JARVIS →
-Assistant → Contacts → Import .vcf…</strong>. Review the counts before
-saving. Imports are kept locally and existing contacts are not
-overwritten. Cards with multiple numbers or conflicting names are
-skipped. Store numbers with a country code; the review can offer to add
-<strong>+91</strong> to matching 10-digit Indian mobile numbers if you
-confirm.</li>
-<li><strong><code>call +919876543210</code></strong> is the format for a
-carrier call through your already checked Android connection (replace
-the example with the intended number);
-<strong><code>dial phone &lt;number&gt;</code></strong> only opens the
-dialer. <strong><code>whatsapp video Mom</code></strong> opens the
-official WhatsApp chat link on the PC for an exact saved or imported
-name. Check the recipient and click the video camera in WhatsApp
-Desktop. JARVIS does not start the WhatsApp call. The browser may retain
-the chat link.</li>
-</ul>
-<p>In JARVIS, type <strong>C</strong>, <strong>R</strong>,
-<strong>B</strong>, or <strong>Y</strong> and press <strong>Tab</strong>
-to fill <strong>ChatGPT</strong>, <strong>Riot Client</strong>,
-<strong>Brave</strong>, or the installed <strong>YouTube</strong> app
-first. Press Enter to open the app. For music or video, type
-<strong>P</strong> and press <strong>Enter</strong> to play or pause the
-selected Media source.</p>
-<p>When Desktop Lyrics is on, focusing the Island does not hide lyrics
-if you were already on the desktop. Minimizing the last visible app or
-using Show Desktop brings them back without a click, while foreground
-apps still hide the overlay. The Correct guess feature, Phone,
-Workspaces, and the ZIP updater carry over.</p>
-<h3 id="on-phone-preview-5-or-earlier-only">On Phone Preview 5 or
-earlier only</h3>
+<h2 id="try-it-without-replacing-your-island">Try it without replacing
+your Island</h2>
+<p>JARVIS can suggest Windows apps by name without typing
+<code>open</code>, and it finds more eligible apps from Windows and the
+Start menu. This is also the first preview that can apply future Island
+update ZIPs itself.</p>
+<h3 id="add-the-updater-once">Add the updater once</h3>
 <ol type="1">
 <li>Right-click the old Island tray icon (look under <strong>^</strong>)
 and choose <strong>Quit Dynamic Island</strong>.</li>
@@ -306,10 +268,10 @@ your original startup entry is untouched.</li>
 Rainmeter, or PowerShell is required. The EXE is not Windows
 code-signed; only run a copy you trust, and do not disable Windows
 security.</p>
-<h3 id="on-phone-preview-6-or-newer-update-from-the-tray">On Phone
-Preview 6 or newer: update from the tray</h3>
+<h3 id="apply-future-updates-from-the-tray">Apply future updates from
+the tray</h3>
 <ol type="1">
-<li>Download this newer Island update ZIP and leave it zipped.</li>
+<li>Download a newer Island update ZIP and leave it zipped.</li>
 <li>Right-click the Island tray icon and choose <strong>Install update
 ZIP…</strong>. Select the ZIP from a local drive.</li>
 <li>Review the version shown and choose <strong>Yes</strong>. Island
@@ -399,13 +361,9 @@ or after 30 minutes.</p>
 <h2 id="move-around-the-island">Move around the Island</h2>
 <p>Hover over the top-center clock and battery pill to expand it. Moving
 off or switching windows folds it back. VALORANT protection hides it
-while the game is in front. The horizontal constellation is a second tab
-control. From left to right its colored stops are <strong>JARVIS, Media,
-Shelf, Workspaces, Phone</strong>. Click any stop, or hold the left
-mouse button and drag along the bar. The planet also follows wheel and
-keyboard changes. The three-dot button still opens the vertical dots;
-they fade automatically. Animations follow your Windows animation
-setting.</p>
+while the game is in front. Use the three-dot button to show the five
+colored tabs again; they fade automatically. Hover transitions follow
+your Windows animation setting.</p>
 <table>
 <thead>
 <tr class="header">
@@ -445,7 +403,7 @@ JARVIS)</td>
 and over <strong>Phone app tiles</strong> to change pages. The wheel
 switches tabs elsewhere on the Island. Shift+wheel scrolls supported
 panels. The Island tray has shortcuts for Phone, JARVIS, Quick Switch,
-and more.</p>
+Drop Lab, and more.</p>
 <h3 id="jarvis-commands-and-ai-answers">JARVIS commands and AI
 answers</h3>
 <p>Press <strong>Ctrl+.</strong> or choose <strong>Open JARVIS</strong>
@@ -469,19 +427,10 @@ when JARVIS first opens.</li>
 <code>phone status</code>, <code>phone help</code>, and other matches.
 Try <code>sw</code> for <code>switch to</code>, <code>open br</code> for
 matching apps, <code>show tab wo</code> for Workspaces, or
-<code>bs</code> plus your search terms for Brave Search.
-<strong>Shift+Tab</strong> cycles backward and <strong>Esc</strong>
-restores what you typed. Only <strong>Enter</strong> or
-<strong>Send</strong> runs the selected command.</li>
-<li><strong>Target preview:</strong> Try <code>switch to br</code> or
-<code>call mo</code>. A partial match is a suggestion only: use
-<strong>Tab</strong> to fill it in. An exact open-window or saved
-contact match shows its name before you submit. If several windows have
-the same app name, use Windows’ taskbar previews to pick the window. For
-calls, JARVIS never displays the saved number in this preview.
-Previewing does not switch windows, dial, or send anything to AI. Press
-<strong>Enter</strong> or <strong>Send</strong> to submit; Windows or
-Android still rechecks the action.</li>
+<code>b</code> for the Brave search shortcut. <strong>Shift+Tab</strong>
+cycles backward and <strong>Esc</strong> restores what you typed. Only
+<strong>Enter</strong> or <strong>Send</strong> runs the selected
+command.</li>
 <li><strong>Scroll and history:</strong> <strong>↑ / ↓</strong> recalls
 typed entries; the mouse wheel over chat or <strong>Page Up / Page
 Down</strong> reads earlier replies. <strong>Help</strong> shows the
@@ -532,65 +481,70 @@ maximizes within the Windows work area, not F11</td>
 <td style="text-align: left;">Normal close; the app may ask to save</td>
 </tr>
 <tr class="even">
+<td style="text-align: left;">park Notepad, restore parked windows</td>
+<td style="text-align: left;">Minimize a verified window for later and
+restore parked windows</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left;">open workspace Chill, open site
 example.com</td>
 <td style="text-align: left;">Open a saved workspace or exact saved
 website; add the site in Workspaces first</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;">show tab workspaces, open media tab, open
-Lyrics Studio, open Rewind</td>
+Drop Lab, open Lyrics Studio, open Rewind</td>
 <td style="text-align: left;">Open Island panels and tools</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;">open Wi-Fi settings, open Bluetooth
 settings, open sound settings, open display settings</td>
 <td style="text-align: left;">Open the relevant Windows Settings page
 without changing it</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left;">P, play, pause, next track, previous
+<tr class="even">
+<td style="text-align: left;">play, pause, next track, previous
 track</td>
 <td style="text-align: left;">Control the selected Media source</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;">set volume to 30%, mute Spotify</td>
 <td style="text-align: left;">Control Windows output or Spotify
 audio</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;">show time, show battery, now playing</td>
 <td style="text-align: left;">Check local status</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;">bs valorant patch notes</td>
 <td style="text-align: left;">Open a Brave Search results page in the
 installed Brave browser</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;">explain binary search with a quick
 example</td>
 <td style="text-align: left;">Get an answer from the selected AI
 provider</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;">phone, phone status, phone help, set up
 phone wifi, set up phone usb</td>
 <td style="text-align: left;">View or set up the currently selected
 Android connection</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;">open phone Spotify, force stop phone
 Spotify</td>
 <td style="text-align: left;">Launch an exact app from the current Phone
 catalog, or stop one of the supported media apps</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;">contacts, call Mom, call +number</td>
 <td style="text-align: left;">Manage local contact shortcuts or request
 a carrier call on connected Android</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;">dial phone +number, open phone link, call
 options</td>
 <td style="text-align: left;">Preview the dialer, open Windows Phone
@@ -598,23 +552,6 @@ Link, or see calling instructions</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Additional Windows apps:</strong> Try
-<code>open Riot Client</code>, <code>open Brave</code>,
-<code>open YouTube</code>, <code>open ChatGPT</code>,
-<code>open PowerShell</code>, <code>open Terminal</code>, or
-<code>open Wallpaper Engine</code>. Windows Terminal must be installed;
-PowerShell opens the standard Windows PowerShell window, not a script.
-Riot opens the launcher, not VALORANT. For a custom Riot installation,
-you can pin <code>RiotClientServices.exe</code> from its Riot Client
-folder via <strong>Workspaces → App library → Browse…</strong>.
-Wallpaper Engine uses an installed Steam copy. Browser-installed YouTube
-and ChatGPT apps work from compatible Chrome, Edge, or Brave
-registrations; a plain website or browser tab does not count as an
-installed app. If the app is installed but doesn’t appear, launch it
-from Windows Start or pin it directly in <strong>Workspaces → App
-library</strong> if it is listed there. If the same web app is installed
-in more than one browser profile, choose its specific entry from
-Start.</p>
 <p><strong>Brave search:</strong> Type <code>bs</code> and your terms.
 Results open via <a
 href="https://support.brave.app/hc/en-us/articles/4403568397837-Brave-Search-FAQ">Brave
@@ -626,56 +563,7 @@ its own history.</p>
 using app names or Tab completion. Force-stop is limited to verified
 Spotify, YouTube, YouTube Music, and Netflix installs. No commands use a
 microphone, wake word, or arbitrary shell. Floating lyrics are
-desktop-only. Island focus keeps the current desktop context; Quick
-Settings and other foreground apps may still hide them.</p>
-<h3 id="train-jarvis-on-your-own-phrases">Train JARVIS on your own
-phrases</h3>
-<ol type="1">
-<li>Open <strong>JARVIS → Assistant → Intent training…</strong>. Click
-<strong>Choose CSV…</strong> and select your edited
-<code>examples.csv</code> from the Python lab. Use the original
-<code>split,intent,text</code> columns. Only <code>train</code> rows
-teach the model. Keep <code>dev</code> and <code>test</code>
-separate.</li>
-<li>Let JARVIS train, then choose <strong>Save on this PC</strong> to
-remember the model on this Windows account, or <strong>Use this
-session</strong> to try it until you quit. <strong>Reset to
-starter</strong> is in the same menu. Neither training nor predictions
-need Python, an API key, or an internet connection.</li>
-<li>Type something like <code>skip this one</code>. If JARVIS offers
-<code>next track</code>, <strong>Tab</strong> or the first
-<strong>Enter</strong> fills the literal command. Review it, then press
-<strong>Enter</strong> to run it through the normal Media controls.
-<strong>Esc</strong> before running restores your original phrase.</li>
-</ol>
-<p>The model can only suggest play, pause, next track, previous track,
-now playing, volume up, or volume down. It can be wrong or abstain.
-Existing exact commands, phone/contact commands and app completion keep
-their normal behavior. Start with <code>ask</code> to send an AI
-question deliberately. If there is no suggestion, normal JARVIS routing
-applies; an ordinary question may still go to your selected AI provider.
-The local model does not send your training examples to any
-provider.</p>
-<h3 id="teach-a-correction">Teach a correction</h3>
-<ol type="1">
-<li>Type a media phrase that JARVIS misreads. Click <strong>Correct
-guess</strong> beside the suggestion. You can also use it while
-reviewing a command that the model filled into the input.</li>
-<li>Pick the label you meant, or <strong>Not a command</strong>. Click
-<strong>Save correction</strong>. That adds one training example to the
-current local model, without executing a command or editing your
-original CSV.</li>
-<li>Compare the before and after counts on the built-in check phrases,
-then try a different wording of your own. One correction does not
-guarantee a better guess. The built-in phrases are a repeatable practice
-check, not guaranteed unseen for a model imported from your own
-CSV.</li>
-</ol>
-<p>Corrections are explicit, not collected from your chat history.
-Learned word counts are saved in the Windows-protected local model. Use
-generic media phrases and leave out names, passwords, links, and other
-private details. Reimporting a CSV or resetting to starter replaces the
-saved model, including its corrections.</p>
+desktop-only and may hide while the tray or Quick Settings is open.</p>
 <h3 id="call-saved-contacts-from-jarvis">Call saved contacts from
 JARVIS</h3>
 <ol type="1">
@@ -747,7 +635,8 @@ account history.</p>
 <h3 id="desktop-tools">Desktop tools</h3>
 <ul>
 <li><strong>Shelf</strong> keeps references to local files; removing a
-card doesn’t delete the original.</li>
+card doesn’t delete the original. <strong>Drop Lab</strong> prepares
+copies or exports.</li>
 <li><strong>Workspaces → App library → + Pin app</strong> lists
 installed/running apps or lets you browse for a local executable or
 supported shortcut. Use <strong>‹ Workspaces</strong> to return. The
@@ -763,8 +652,9 @@ exact already-open tab. Websites still open normally without it. Preview
 pairing is separate; do not remove your original extension setup just to
 test.</li>
 <li><strong>Quick Switch</strong> (tray or
-<strong>Ctrl+Alt+Space</strong>) switches among eligible open windows
-and apps.</li>
+<strong>Ctrl+Alt+Space</strong>), <strong>Window Parking</strong>, and
+<strong>Live Cutouts</strong> switch, minimize/restore, or display live
+thumbnails of eligible windows, respectively.</li>
 </ul>
 <h3 id="the-separate-phone-remote">The separate Phone Remote</h3>
 <p><strong>Phone Remote</strong> is the opposite direction from the
@@ -781,11 +671,8 @@ device addresses. ADB and scrcpy are separate downloads. Some icon art
 is from <a
 href="https://github.com/simple-icons/simple-icons/tree/2.17.1">Simple
 Icons v2.17.1</a> (CC0); the marks belong to their owners.</p>
-<p>The automated tests and Windows x64 build were checked. The native
-training dialog, update restart, and Android controls were not run on a
-physical Windows setup here.</p>
-<p>The Windows x64 application was cross-built and automated tests
-passed. Live app launches, Media playback, and desktop focus transitions
-still need a check on a Windows PC.</p>
+<p>The automated tests and Windows x64 build were checked. Live Windows
+app launch, update and restart, and Android behavior were not tested on
+a physical device here.</p>
 </body>
 </html>
