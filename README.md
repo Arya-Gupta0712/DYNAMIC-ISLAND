@@ -2,6 +2,10 @@
 
 A Windows Dynamic Island-style desktop app with media controls, JARVIS, workspaces, phone tools, lyrics, and an optional browser helper.
 
+**[Download Dynamic Island Preview 15 for Windows](https://raw.githubusercontent.com/Arya-Gupta0712/DYNAMIC-ISLAND/main/Dynamic-Island-Phone-Preview-15.zip)**
+
+Download the app ZIP using the link above, not GitHub’s **Code → Download ZIP** (which downloads a copy of the repository).
+
 ## Before you install
 
 - **Operating system:** 64-bit Windows 10 version 1809 or newer, or Windows 11
@@ -9,11 +13,9 @@ A Windows Dynamic Island-style desktop app with media controls, JARVIS, workspac
 - **Not required:** Rainmeter, PowerShell, or an installer
 - **Optional:** Android Platform-Tools for the Phone tab; scrcpy for phone mirroring
 
-> The Windows executable is distributed inside the Dynamic Island ZIP package. If you downloaded only this GitHub repository, download the latest ZIP package separately.
-
 ## Install Dynamic Island for the first time
 
-1. Download the latest Dynamic Island ZIP package.
+1. Download **Dynamic-Island-Phone-Preview-15.zip** using the link above.
 2. Right-click the ZIP file and choose **Extract All**.
 3. Extract it to a normal writable folder, for example:
    `C:\Users\YourName\Apps\DynamicIsland`
@@ -37,7 +39,7 @@ Do not replace your original non-preview Island application. Your preview settin
 
 ### Phone Preview 6 or newer
 
-1. Download the new update ZIP and **leave it zipped**.
+1. Download the app ZIP linked above and **leave it zipped**. If you already have Preview 15, you do not need to install it again.
 2. Right-click the Island tray icon.
 3. Choose **Install update ZIP…**
 4. Select the ZIP file.
@@ -113,8 +115,8 @@ Turn Wireless debugging off or remove the PC from **Paired devices** when finish
 
 ## Project contents
 
-- `Dynamic Island Phone Preview.exe` — Windows application, distributed in the ZIP package
+- `Dynamic-Island-Phone-Preview-15.zip` — Windows app package, including the executable
 - `Browser Helper/` — optional browser extension
-- `ISLAND-UPDATE.json` and `ISLAND-UPDATE.sig` — update verification files
+- For tray updates, use the matching verification files **inside the ZIP**, not the older files in the repository root.
 - `README.html` and `README.txt` — full documentation
 
