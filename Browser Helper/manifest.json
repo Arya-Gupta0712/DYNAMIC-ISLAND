@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Dynamic Island Tab Helper",
+  "description": "Opens a site requested from Dynamic Island, or focuses its exact existing tab.",
+  "version": "1.0.0",
+  "permissions": ["tabs", "storage", "alarms"],
+  "host_permissions": ["http://127.0.0.1:43829/*"],
+  "background": { "service_worker": "worker.mjs", "type": "module" },
+  "action": { "default_popup": "popup.html", "default_title": "Dynamic Island Tab Helper" }
+}

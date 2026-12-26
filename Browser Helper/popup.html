@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="popup.css">
+<title>Dynamic Island Tab Helper</title>
+</head>
+<body>
+<header>
+  <span class="island" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  <div><strong>Dynamic Island</strong><div class="sub">Browser tab helper</div></div>
+</header>
+<section aria-labelledby="pair-title">
+  <h1 id="pair-title">Pair this browser</h1>
+  <p>Use the pairing code shown in the Dynamic Island app.</p>
+  <form id="pair">
+    <label for="browser">Browser</label>
+    <select id="browser" required>
+      <option value="brave">Brave</option><option value="chrome">Chrome</option><option value="edge">Edge</option>
+    </select>
+    <label for="token">Pairing code</label>
+    <input id="token" type="password" placeholder="Paste the local code" autocomplete="off" spellcheck="false" maxlength="128">
+    <div class="actions">
+      <button id="save" type="submit">Pair</button>
+      <button id="disconnect" class="secondary" type="button" hidden>Disconnect</button>
+    </div>
+  </form>
+  <p id="status" class="status" aria-live="polite">Checking pairing…</p>
+</section>
+<footer>Only requests from your own PC. Your history is never sent to the app.</footer>
+<script type="module" src="popup.mjs"></script>
+</body>
+</html>
